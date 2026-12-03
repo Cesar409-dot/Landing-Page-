@@ -1,0 +1,46 @@
+﻿
+> landing-page@0.0.0 test:e2e
+> node scripts/playwright.mjs test
+
+
+Running 22 tests using 2 workers
+
+npm.cmd : (node:20552) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+No linha:2 caractere:1
++ npm.cmd run test:e2e 2>&1 | Tee-Object -FilePath docs/evidencias/test ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ((node:20552) Wa... env being set.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:18316) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 [desktop-chromium] › tests\favorito.spec.js:14:1 › inicia sem favorito e com controle acessível (2.4s)
+  ✓   1 [desktop-chromium] › tests\favorito.spec.js:22:3 › salva Foco e recupera após recarregar (3.1s)
+  ✓   3 [desktop-chromium] › tests\favorito.spec.js:22:3 › salva Aconchego e recupera após recarregar (2.2s)
+  ✓   4 [desktop-chromium] › tests\favorito.spec.js:22:3 › salva Criatividade e recupera após recarregar (2.3s)
+  ✓   5 [desktop-chromium] › tests\favorito.spec.js:34:1 › trocar seleção preserva favorito e aplicar atualiza seleção e prévia (2.0s)
+  ✓   6 [desktop-chromium] › tests\favorito.spec.js:47:1 › substitui o único favorito pelo cenário atual (2.1s)
+  ✓   7 [desktop-chromium] › tests\favorito.spec.js:57:3 › remove favorito com o próprio selecionado e mantém remoção (1.9s)
+  ✓   8 [desktop-chromium] › tests\favorito.spec.js:57:3 › remove favorito com outro cenário selecionado e mantém remoção (2.0s)
+  ✓   9 [desktop-chromium] › tests\favorito.spec.js:68:1 › ignora identificador inválido salvo no navegador (1.7s)
+  ✓  10 [desktop-chromium] › tests\favorito.spec.js:76:1 › armazenamento indisponível mantém escolha em memória e informa limitação (1.9s)
+  ✓  11 [desktop-chromium] › tests\favorito.spec.js:90:1 › permite favoritar pelo teclado e mantém controles dentro da tela (2.6s)
+(node:11156) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:868) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  12 [celular-chromium] › tests\favorito.spec.js:14:1 › inicia sem favorito e com controle acessível (2.9s)
+  ✓  13 [celular-chromium] › tests\favorito.spec.js:22:3 › salva Foco e recupera após recarregar (3.6s)
+  ✓  14 [celular-chromium] › tests\favorito.spec.js:22:3 › salva Aconchego e recupera após recarregar (2.2s)
+  ✓  16 [celular-chromium] › tests\favorito.spec.js:34:1 › trocar seleção preserva favorito e aplicar atualiza seleção e prévia (2.3s)
+  ✓  15 [celular-chromium] › tests\favorito.spec.js:22:3 › salva Criatividade e recupera após recarregar (2.6s)
+  ✓  18 [celular-chromium] › tests\favorito.spec.js:57:3 › remove favorito com o próprio selecionado e mantém remoção (1.8s)
+  ✓  17 [celular-chromium] › tests\favorito.spec.js:47:1 › substitui o único favorito pelo cenário atual (2.0s)
+  ✓  20 [celular-chromium] › tests\favorito.spec.js:68:1 › ignora identificador inválido salvo no navegador (1.9s)
+  ✓  19 [celular-chromium] › tests\favorito.spec.js:57:3 › remove favorito com outro cenário selecionado e mantém remoção (2.1s)
+  ✓  21 [celular-chromium] › tests\favorito.spec.js:76:1 › armazenamento indisponível mantém escolha em memória e informa limitação (1.8s)
+  ✓  22 [celular-chromium] › tests\favorito.spec.js:90:1 › permite favoritar pelo teclado e mantém controles dentro da tela (3.3s)
+
+  22 passed (31.9s)
+

@@ -1,0 +1,38 @@
+RELATÓRIOS DE EXECUÇÃO — PLAYWRIGHT
+
+Atividade 03: cenário favorito da Nuvem Aura.
+Os três relatórios HTML foram gerados pelo reporter oficial do Playwright.
+
+01-implementacao-correta/index.html
+Execução com a implementação correta: 22 testes aprovados.
+
+02-falha-intencional/index.html
+Execução após alterar a gravação do favorito para salvar sempre 'foco'.
+Resultado esperado: 6 testes reprovados e 16 aprovados.
+Os detalhes de cada falha incluem esperado/recebido, captura de tela e trace.
+A substituição do favorito mostra, após recarregar, “Favorito: Foco” quando
+o esperado era “Favorito: Criatividade”.
+
+03-codigo-restaurado/index.html
+Execução após restaurar a gravação correta: 22 testes aprovados.
+
+COMO CONSULTAR
+
+Extraia todo o ZIP, preservando a estrutura de pastas.
+Abra index.html da execução desejada para consultar os resultados.
+Não envie apenas o index.html da falha: suas evidências também estão nas
+pastas data e trace que acompanham o relatório.
+
+Para consultar usando o servidor do Playwright, a partir da pasta do projeto:
+node scripts/playwright.mjs show-report docs/relatorios-playwright/02-falha-intencional
+
+Para gerar novamente as três execuções:
+Em um terminal, mantenha o servidor aberto:
+npm run dev -- --host 127.0.0.1 --port 4173 --strictPort
+Em outro terminal, execute:
+node scripts/gerar-relatorios.mjs
+
+Cada pasta também contém execucao.txt com a saída da execução.
+Os testes são os mesmos nas três etapas, sem mudanças nas asserções.
+Ambientes: Chromium desktop e emulação de celular Pixel 7.
+A implementação final está correta; a alteração intencional foi revertida.

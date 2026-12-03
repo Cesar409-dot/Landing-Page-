@@ -6,6 +6,7 @@ import { ProductVisual } from '../../components/ProductVisual/ProductVisual';
 import { Button } from '../../components/Button/Button';
 import { BenefitCard } from '../../components/BenefitCard/BenefitCard';
 import { ScenarioSelector } from '../../components/ScenarioSelector/ScenarioSelector';
+import { FavoriteScenario } from '../../components/FavoriteScenario/FavoriteScenario';
 import { StepCard } from '../../components/StepCard/StepCard';
 import { TestimonialCard } from '../../components/TestimonialCard/TestimonialCard';
 import { PricingCard } from '../../components/PricingCard/PricingCard';
@@ -195,6 +196,10 @@ export function LandingPage() {
                 <ScenarioSelector 
                   cenarios={cenarios} 
                   cenarioSelecionado={cenarioSelecionado} 
+                  onSelecionar={handleCenarioChange}
+                />
+                <FavoriteScenario
+                  cenarioSelecionado={cenarioSelecionado}
                   onSelecionar={handleCenarioChange}
                 />
                 <p className={styles.controlsHint}>

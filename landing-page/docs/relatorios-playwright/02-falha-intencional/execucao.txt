@@ -1,0 +1,265 @@
+
+Running 22 tests using 2 workers
+
+(node:2748) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:18500) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 [desktop-chromium] › tests\favorito.spec.js:14:1 › inicia sem favorito e com controle acessível (2.4s)
+  ✓   1 [desktop-chromium] › tests\favorito.spec.js:22:3 › salva Foco e recupera após recarregar (3.1s)
+  ✘   3 [desktop-chromium] › tests\favorito.spec.js:22:3 › salva Aconchego e recupera após recarregar (7.5s)
+  ✘   4 [desktop-chromium] › tests\favorito.spec.js:22:3 › salva Criatividade e recupera após recarregar (7.3s)
+(node:10596) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:15392) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   5 [desktop-chromium] › tests\favorito.spec.js:34:1 › trocar seleção preserva favorito e aplicar atualiza seleção e prévia (3.2s)
+  ✓   7 [desktop-chromium] › tests\favorito.spec.js:57:3 › remove favorito com o próprio selecionado e mantém remoção (1.9s)
+  ✓   8 [desktop-chromium] › tests\favorito.spec.js:57:3 › remove favorito com outro cenário selecionado e mantém remoção (1.9s)
+  ✓   9 [desktop-chromium] › tests\favorito.spec.js:68:1 › ignora identificador inválido salvo no navegador (2.0s)
+  ✘   6 [desktop-chromium] › tests\favorito.spec.js:47:1 › substitui o único favorito pelo cenário atual (9.0s)
+  ✓  10 [desktop-chromium] › tests\favorito.spec.js:76:1 › armazenamento indisponível mantém escolha em memória e informa limitação (1.8s)
+(node:18028) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:13284) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  11 [desktop-chromium] › tests\favorito.spec.js:90:1 › permite favoritar pelo teclado e mantém controles dentro da tela (3.5s)
+  ✓  12 [celular-chromium] › tests\favorito.spec.js:14:1 › inicia sem favorito e com controle acessível (3.2s)
+(node:14172) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  14 [celular-chromium] › tests\favorito.spec.js:22:3 › salva Foco e recupera após recarregar (4.2s)
+  ✘  13 [celular-chromium] › tests\favorito.spec.js:22:3 › salva Aconchego e recupera após recarregar (7.1s)
+(node:5032) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  16 [celular-chromium] › tests\favorito.spec.js:34:1 › trocar seleção preserva favorito e aplicar atualiza seleção e prévia (4.0s)
+  ✘  15 [celular-chromium] › tests\favorito.spec.js:22:3 › salva Criatividade e recupera após recarregar (6.7s)
+(node:19504) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  18 [celular-chromium] › tests\favorito.spec.js:57:3 › remove favorito com o próprio selecionado e mantém remoção (3.9s)
+  ✘  17 [celular-chromium] › tests\favorito.spec.js:47:1 › substitui o único favorito pelo cenário atual (7.7s)
+  ✓  19 [celular-chromium] › tests\favorito.spec.js:57:3 › remove favorito com outro cenário selecionado e mantém remoção (2.0s)
+(node:14880) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  20 [celular-chromium] › tests\favorito.spec.js:76:1 › armazenamento indisponível mantém escolha em memória e informa limitação (1.6s)
+  ✓  22 [celular-chromium] › tests\favorito.spec.js:90:1 › permite favoritar pelo teclado e mantém controles dentro da tela (3.4s)
+  ✓  21 [celular-chromium] › tests\favorito.spec.js:68:1 › ignora identificador inválido salvo no navegador (3.6s)
+
+
+  1) [desktop-chromium] › tests\favorito.spec.js:22:3 › salva Aconchego e recupera após recarregar ─
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "aconchego"
+    Received: "foco"
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      25 |     await expect(status(page)).toHaveText(`Favorito: ${nome}`);
+      26 |     await expect(card(page).getByRole('button', { name: 'Remover favorito' })).toHaveAttribute('aria-pressed', 'true');
+    > 27 |     await expect.poll(() => armazenado(page)).toBe(id);
+         |                                               ^
+      28 |     await page.reload();
+      29 |     await expect(status(page)).toHaveText(`Favorito: ${nome}`);
+      30 |     await expect(selecionar(page, 'Foco')).toHaveAttribute('aria-pressed', 'true');
+        at C:\Users\vequi\Downloads\project\Landing-Page-\landing-page\tests\favorito.spec.js:27:47
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\favorito-salva-Aconchego-e-recupera-após-recarregar-desktop-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\favorito-salva-Aconchego-e-recupera-após-recarregar-desktop-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\favorito-salva-Aconchego-e-recupera-após-recarregar-desktop-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\favorito-salva-Aconchego-e-recupera-após-recarregar-desktop-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [desktop-chromium] › tests\favorito.spec.js:22:3 › salva Criatividade e recupera após recarregar 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "criatividade"
+    Received: "foco"
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      25 |     await expect(status(page)).toHaveText(`Favorito: ${nome}`);
+      26 |     await expect(card(page).getByRole('button', { name: 'Remover favorito' })).toHaveAttribute('aria-pressed', 'true');
+    > 27 |     await expect.poll(() => armazenado(page)).toBe(id);
+         |                                               ^
+      28 |     await page.reload();
+      29 |     await expect(status(page)).toHaveText(`Favorito: ${nome}`);
+      30 |     await expect(selecionar(page, 'Foco')).toHaveAttribute('aria-pressed', 'true');
+        at C:\Users\vequi\Downloads\project\Landing-Page-\landing-page\tests\favorito.spec.js:27:47
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\favorito-salva-Criatividade-e-recupera-após-recarregar-desktop-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\favorito-salva-Criatividade-e-recupera-após-recarregar-desktop-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\favorito-salva-Criatividade-e-recupera-após-recarregar-desktop-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\favorito-salva-Criatividade-e-recupera-após-recarregar-desktop-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [desktop-chromium] › tests\favorito.spec.js:47:1 › substitui o único favorito pelo cenário atual 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByRole('region', { name: 'Cenário favorito', exact: true }).getByRole('status')
+    Expected: "Favorito: Criatividade"
+    Received: "Favorito: Foco"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" getByRole('region', { name: 'Cenário favorito', exact: true }).getByRole('status') with timeout 5000ms
+      - waiting for getByRole('region', { name: 'Cenário favorito', exact: true }).getByRole('status')
+        13 × locator resolved to <p role="status">Favorito: Foco</p>
+           - unexpected value "Favorito: Foco"
+
+
+      51 |   await expect(status(page)).toHaveText('Favorito: Criatividade');
+      52 |   await page.reload();
+    > 53 |   await expect(status(page)).toHaveText('Favorito: Criatividade');
+         |                              ^
+      54 | });
+      55 |
+      56 | for (const outroSelecionado of [false, true]) {
+        at C:\Users\vequi\Downloads\project\Landing-Page-\landing-page\tests\favorito.spec.js:53:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\favorito-substitui-o-único-favorito-pelo-cenário-atual-desktop-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\favorito-substitui-o-único-favorito-pelo-cenário-atual-desktop-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\favorito-substitui-o-único-favorito-pelo-cenário-atual-desktop-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\favorito-substitui-o-único-favorito-pelo-cenário-atual-desktop-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [celular-chromium] › tests\favorito.spec.js:22:3 › salva Aconchego e recupera após recarregar ─
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "aconchego"
+    Received: "foco"
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      25 |     await expect(status(page)).toHaveText(`Favorito: ${nome}`);
+      26 |     await expect(card(page).getByRole('button', { name: 'Remover favorito' })).toHaveAttribute('aria-pressed', 'true');
+    > 27 |     await expect.poll(() => armazenado(page)).toBe(id);
+         |                                               ^
+      28 |     await page.reload();
+      29 |     await expect(status(page)).toHaveText(`Favorito: ${nome}`);
+      30 |     await expect(selecionar(page, 'Foco')).toHaveAttribute('aria-pressed', 'true');
+        at C:\Users\vequi\Downloads\project\Landing-Page-\landing-page\tests\favorito.spec.js:27:47
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\favorito-salva-Aconchego-e-recupera-após-recarregar-celular-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\favorito-salva-Aconchego-e-recupera-após-recarregar-celular-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\favorito-salva-Aconchego-e-recupera-após-recarregar-celular-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\favorito-salva-Aconchego-e-recupera-após-recarregar-celular-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [celular-chromium] › tests\favorito.spec.js:22:3 › salva Criatividade e recupera após recarregar 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "criatividade"
+    Received: "foco"
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      25 |     await expect(status(page)).toHaveText(`Favorito: ${nome}`);
+      26 |     await expect(card(page).getByRole('button', { name: 'Remover favorito' })).toHaveAttribute('aria-pressed', 'true');
+    > 27 |     await expect.poll(() => armazenado(page)).toBe(id);
+         |                                               ^
+      28 |     await page.reload();
+      29 |     await expect(status(page)).toHaveText(`Favorito: ${nome}`);
+      30 |     await expect(selecionar(page, 'Foco')).toHaveAttribute('aria-pressed', 'true');
+        at C:\Users\vequi\Downloads\project\Landing-Page-\landing-page\tests\favorito.spec.js:27:47
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\favorito-salva-Criatividade-e-recupera-após-recarregar-celular-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\favorito-salva-Criatividade-e-recupera-após-recarregar-celular-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\favorito-salva-Criatividade-e-recupera-após-recarregar-celular-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\favorito-salva-Criatividade-e-recupera-após-recarregar-celular-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [celular-chromium] › tests\favorito.spec.js:47:1 › substitui o único favorito pelo cenário atual 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByRole('region', { name: 'Cenário favorito', exact: true }).getByRole('status')
+    Expected: "Favorito: Criatividade"
+    Received: "Favorito: Foco"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" getByRole('region', { name: 'Cenário favorito', exact: true }).getByRole('status') with timeout 5000ms
+      - waiting for getByRole('region', { name: 'Cenário favorito', exact: true }).getByRole('status')
+        13 × locator resolved to <p role="status">Favorito: Foco</p>
+           - unexpected value "Favorito: Foco"
+
+
+      51 |   await expect(status(page)).toHaveText('Favorito: Criatividade');
+      52 |   await page.reload();
+    > 53 |   await expect(status(page)).toHaveText('Favorito: Criatividade');
+         |                              ^
+      54 | });
+      55 |
+      56 | for (const outroSelecionado of [false, true]) {
+        at C:\Users\vequi\Downloads\project\Landing-Page-\landing-page\tests\favorito.spec.js:53:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\favorito-substitui-o-único-favorito-pelo-cenário-atual-celular-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\favorito-substitui-o-único-favorito-pelo-cenário-atual-celular-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\favorito-substitui-o-único-favorito-pelo-cenário-atual-celular-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\favorito-substitui-o-único-favorito-pelo-cenário-atual-celular-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6 failed
+    [desktop-chromium] › tests\favorito.spec.js:22:3 › salva Aconchego e recupera após recarregar ──
+    [desktop-chromium] › tests\favorito.spec.js:22:3 › salva Criatividade e recupera após recarregar 
+    [desktop-chromium] › tests\favorito.spec.js:47:1 › substitui o único favorito pelo cenário atual 
+    [celular-chromium] › tests\favorito.spec.js:22:3 › salva Aconchego e recupera após recarregar ──
+    [celular-chromium] › tests\favorito.spec.js:22:3 › salva Criatividade e recupera após recarregar 
+    [celular-chromium] › tests\favorito.spec.js:47:1 › substitui o único favorito pelo cenário atual 
+  16 passed (1.1m)

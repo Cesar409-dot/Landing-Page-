@@ -1,0 +1,35 @@
+
+Running 22 tests using 2 workers
+
+(node:9208) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:16648) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [desktop-chromium] › tests\favorito.spec.js:14:1 › inicia sem favorito e com controle acessível (2.4s)
+  ✓   2 [desktop-chromium] › tests\favorito.spec.js:22:3 › salva Foco e recupera após recarregar (3.7s)
+  ✓   3 [desktop-chromium] › tests\favorito.spec.js:22:3 › salva Aconchego e recupera após recarregar (2.3s)
+  ✓   4 [desktop-chromium] › tests\favorito.spec.js:22:3 › salva Criatividade e recupera após recarregar (2.7s)
+  ✓   5 [desktop-chromium] › tests\favorito.spec.js:34:1 › trocar seleção preserva favorito e aplicar atualiza seleção e prévia (2.2s)
+  ✓   6 [desktop-chromium] › tests\favorito.spec.js:47:1 › substitui o único favorito pelo cenário atual (2.5s)
+  ✓   7 [desktop-chromium] › tests\favorito.spec.js:57:3 › remove favorito com o próprio selecionado e mantém remoção (2.3s)
+  ✓   8 [desktop-chromium] › tests\favorito.spec.js:57:3 › remove favorito com outro cenário selecionado e mantém remoção (2.0s)
+  ✓   9 [desktop-chromium] › tests\favorito.spec.js:68:1 › ignora identificador inválido salvo no navegador (1.8s)
+  ✓  10 [desktop-chromium] › tests\favorito.spec.js:76:1 › armazenamento indisponível mantém escolha em memória e informa limitação (2.1s)
+  ✓  11 [desktop-chromium] › tests\favorito.spec.js:90:1 › permite favoritar pelo teclado e mantém controles dentro da tela (2.9s)
+(node:9808) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:13048) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  12 [celular-chromium] › tests\favorito.spec.js:14:1 › inicia sem favorito e com controle acessível (3.5s)
+  ✓  13 [celular-chromium] › tests\favorito.spec.js:22:3 › salva Foco e recupera após recarregar (4.1s)
+  ✓  14 [celular-chromium] › tests\favorito.spec.js:22:3 › salva Aconchego e recupera após recarregar (3.1s)
+  ✓  15 [celular-chromium] › tests\favorito.spec.js:22:3 › salva Criatividade e recupera após recarregar (2.5s)
+  ✓  16 [celular-chromium] › tests\favorito.spec.js:34:1 › trocar seleção preserva favorito e aplicar atualiza seleção e prévia (2.2s)
+  ✓  17 [celular-chromium] › tests\favorito.spec.js:47:1 › substitui o único favorito pelo cenário atual (2.3s)
+  ✓  18 [celular-chromium] › tests\favorito.spec.js:57:3 › remove favorito com o próprio selecionado e mantém remoção (2.0s)
+  ✓  19 [celular-chromium] › tests\favorito.spec.js:57:3 › remove favorito com outro cenário selecionado e mantém remoção (2.2s)
+  ✓  20 [celular-chromium] › tests\favorito.spec.js:68:1 › ignora identificador inválido salvo no navegador (1.8s)
+  ✓  21 [celular-chromium] › tests\favorito.spec.js:76:1 › armazenamento indisponível mantém escolha em memória e informa limitação (1.9s)
+  ✓  22 [celular-chromium] › tests\favorito.spec.js:90:1 › permite favoritar pelo teclado e mantém controles dentro da tela (3.5s)
+
+  22 passed (35.6s)

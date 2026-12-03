@@ -1,0 +1,5 @@
+--- a/src/components/FavoriteScenario/FavoriteScenario.jsx
++++ b/src/components/FavoriteScenario/FavoriteScenario.jsx
+@@ -26 +26 @@
+-      if (id) localStorage.setItem(STORAGE_KEY, id);
++      if (id) localStorage.setItem(STORAGE_KEY, 'foco');

@@ -1,0 +1,35 @@
+﻿[
+    {
+        "etapa":  "01-implementacao-correta",
+        "resultados":  {
+                           "total":  22,
+                           "expected":  22,
+                           "unexpected":  0,
+                           "flaky":  0,
+                           "skipped":  0,
+                           "ok":  true
+                       }
+    },
+    {
+        "etapa":  "02-falha-intencional",
+        "resultados":  {
+                           "total":  22,
+                           "expected":  16,
+                           "unexpected":  6,
+                           "flaky":  0,
+                           "skipped":  0,
+                           "ok":  false
+                       }
+    },
+    {
+        "etapa":  "03-codigo-restaurado",
+        "resultados":  {
+                           "total":  22,
+                           "expected":  22,
+                           "unexpected":  0,
+                           "flaky":  0,
+                           "skipped":  0,
+                           "ok":  true
+                       }
+    }
+]

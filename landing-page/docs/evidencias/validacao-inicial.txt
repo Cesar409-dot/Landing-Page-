@@ -1,0 +1,2 @@
+﻿Validação inicial APROVADA: estado vazio, salvar, persistir, aplicar, substituir e remover.
+
